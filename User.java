@@ -8,4 +8,4 @@ public class User{
         System.out.println("My Name Is "+ name);
 
     }
-}.
+}
